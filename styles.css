@@ -730,3 +730,12 @@ footer .t .row{display:inline-grid!important;width:auto;justify-items:stretch;ga
 
 /* round 17: Safari ignores justify-self on block-level buttons, so give them their width directly */
 .apfirst{padding-top:7rem}@media(max-width:900PX){.apfirst{padding-top:3.5rem}.lo.btn.a.a.a,.sec>.btn.a.a.a{width:fit-content!important}}
+
+/* round 18: launch cards on desktop, both sides filled */
+@media(min-width:901PX){.lc .bd{gap:1.25rem}
+.lci small{display:block;color:var(--mut);font-size:max(0.9375rem,13PX);line-height:max(1.375rem,17.6PX)}.lci b{display:block;font-weight:500;white-space:nowrap}
+.lci .pip{display:flex;align-items:flex-end;justify-content:space-between;gap:1rem}.lci .pip b{font-size:2rem;line-height:2.5rem;letter-spacing:-.03em;color:var(--g)}
+.lci .pip .ho{text-align:right}.lci .pip .ho b{color:var(--ink);font-size:max(1.25rem,14PX);line-height:2.5rem;letter-spacing:-.01em}
+.lci .pis{display:flex;justify-content:space-between;gap:1rem;margin-top:1.25rem;padding-top:1.25rem;border-top:1PX solid var(--line)}.lci .pis b{font-size:max(1.125rem,14PX);line-height:max(1.75rem,22.4PX)}.lci .pis>:last-child{text-align:right}}
+@media(min-width:901PX){.prow .lci{display:none!important}.three .prow .lci{display:block!important;margin-top:1.5rem}.three .prow .inf .pr,.three .prow .inf .fg{display:none}}
+@media(min-width:901PX){.list.three .prow{align-content:stretch;grid-template-rows:auto 1fr}.list.three .prow .inf{display:flex;flex-direction:column;justify-content:flex-start}.list.three .prow .inf .bt{margin-top:auto;padding-top:1.25rem}}
