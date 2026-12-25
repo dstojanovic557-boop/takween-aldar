@@ -737,5 +737,20 @@ footer .t .row{display:inline-grid!important;width:auto;justify-items:stretch;ga
 .lci .pip{display:flex;align-items:flex-end;justify-content:space-between;gap:1rem}.lci .pip b{font-size:2rem;line-height:2.5rem;letter-spacing:-.03em;color:var(--g)}
 .lci .pip .ho{text-align:right}.lci .pip .ho b{color:var(--ink);font-size:max(1.25rem,14PX);line-height:2.5rem;letter-spacing:-.01em}
 .lci .pis{display:flex;justify-content:space-between;gap:1rem;margin-top:1.25rem;padding-top:1.25rem;border-top:1PX solid var(--line)}.lci .pis b{font-size:max(1.125rem,14PX);line-height:max(1.75rem,22.4PX)}.lci .pis>:last-child{text-align:right}}
-@media(min-width:901PX){.prow .lci{display:none!important}.three .prow .lci{display:block!important;margin-top:1.5rem}.three .prow .inf .pr,.three .prow .inf .fg{display:none}}
 @media(min-width:901PX){.list.three .prow{align-content:stretch;grid-template-rows:auto 1fr}.list.three .prow .inf{display:flex;flex-direction:column;justify-content:flex-start}.list.three .prow .inf .bt{margin-top:auto;padding-top:1.25rem}}
+
+/* round 19: list/map switch on the map page, calmer project rows */
+.pmh{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-top:0.5rem}.pmh .seg{flex:none;padding:0.375rem}.pmh .seg a{height:2.75rem;padding:0 1.25rem}.pmh .seg i{top:0.375rem;height:2.75rem}
+.pmi b{line-height:max(1.75rem,22.4PX)}.pmi small{margin-top:0.25rem;line-height:max(1.375rem,17.6PX)}
+.pmi .p{display:inline-flex;align-items:center;gap:0.5rem;margin-top:0.875rem;height:2.25rem;padding:0 0.875rem;border-radius:1.125rem;background:var(--m);font-size:max(1rem,13PX);line-height:1;white-space:nowrap;transition:background .25s,color .25s}.pmi .p svg{margin:0}
+.pmi.on .p,.pmi:hover .p{background:var(--g);color:#fff}.pmi.on .p svg,.pmi:hover .p svg{color:#fff}
+@media(min-width:901PX){.pmi .im{height:8rem}}
+@media(max-width:900PX){.pmh{padding-top:0;flex-wrap:wrap}.pmh .seg{display:grid;grid-template-columns:1fr 1fr;width:100%}.pmh .seg a{justify-content:center}.pmi .p{margin-top:0.625rem;height:2rem;padding:0 0.75rem;font-size:max(0.9375rem,13PX)}.pmi small{margin-top:0.125rem;line-height:max(1.25rem,16PX)}}
+@media(min-width:901PX){.pmap .lst{grid-template-columns:minmax(0,1fr)}}@media(min-width:901PX) and (max-width:1100PX){.pmh{flex-wrap:wrap}.pmh h1{font-size:2.5rem!important;line-height:3rem!important;white-space:nowrap}.pmi{gap:0.75rem}.pmi .im{width:7rem;height:7rem}}
+
+/* round 20: grid cards keep price and specs, the developer sits on the right */
+.dlg{display:none}
+@media(min-width:901PX){.three .prow .pr{position:relative}.three .prow .dlg{display:block;position:absolute;right:0;bottom:0}
+.three .dlg .dv{display:flex;align-items:center;justify-content:center;gap:0.5rem;min-width:7rem;max-width:11rem;height:3.75rem;padding:0 1.125rem;border-radius:1.125rem;background:#fff;color:var(--ink);font-size:max(1rem,13PX);line-height:max(1.25rem,16PX);font-weight:500;text-align:center}
+.three .dlg .dv img{display:block;width:auto;height:auto;max-width:6.25rem;max-height:1.75rem;object-fit:contain}.three .dlg .dv:not(:has(img:only-child)) img{max-width:2.25rem}}
+@media(min-width:901PX){.three .prow .inf .pr{margin-top:1.25rem}.three .prow .inf .fg{margin-top:1.25rem}}@media(min-width:901PX) and (max-width:1100PX){.three .dlg .dv{min-width:5.5rem;padding:0 0.75rem;font-size:max(0.9375rem,13PX)}.three .dlg .dv img{max-width:5rem}}
