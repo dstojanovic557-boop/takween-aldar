@@ -712,7 +712,6 @@ footer .t .row{display:inline-grid!important;width:auto;justify-items:stretch;ga
 .chd>.head .lead{max-width:none}
 @media(max-width:900PX){.rd{margin-top:0.5rem;font-size:max(0.9375rem,13PX)}.pc .rd{color:var(--g);margin-top:0.5rem}.mta{width:2.25rem;height:2.25rem}.why>.row{flex-wrap:nowrap!important;gap:0.75rem;position:relative}
 .pl .ib{display:grid;position:absolute;right:0.75rem;top:50%;margin-top:-1.125rem;width:2.25rem;height:2.25rem;background:#fff;color:var(--g)}.pl{position:relative}.pl .ib svg{width:1rem;height:1rem}
-.sec .mq a{position:relative}.sec .mq a:after{content:"";position:absolute;right:0.5625rem;top:0.5625rem;width:0.75rem;height:0.75rem;background:var(--g);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.4' stroke-linecap='round'%3E%3Cpath d='M6 18L18 6M8 6h10v10'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.4' stroke-linecap='round'%3E%3Cpath d='M6 18L18 6M8 6h10v10'/%3E%3C/svg%3E") center/contain no-repeat;opacity:.75}
 .roles .tile[style]{min-height:0!important;gap:1.25rem}
 .chd>.head .lead{text-wrap:balance}}
 .pmi .p{display:inline-flex;align-items:center;gap:0.5rem}.pmi .p svg{width:1rem;height:1rem;flex:none}
@@ -724,3 +723,7 @@ footer .t .row{display:inline-grid!important;width:auto;justify-items:stretch;ga
 .pn[data-p=buy]>a{background:var(--l);border-radius:1.25rem;padding:1rem!important}
 .g4.k2>a.pc.pc.t.t>div{padding-right:3rem}.g4.k2>a.pc.pc.t.t h3{font-size:max(1.0625rem,14PX)!important;letter-spacing:-.035em}}
 @media(max-width:900PX){.pll.pll{display:grid!important}.pll.pll .vv b,.pll.pll .vv small{font-size:max(0.875rem,13PX);line-height:max(1.25rem,16PX)}.pll.pll .vv{gap:0 0.3125rem}.pll.pll a{column-gap:0.75rem;padding-right:0.625rem}.why>.row .mut{display:none}}
+
+/* round 16 */
+@media(max-width:900PX){.pip .ho{text-align:right}.pip .ho b{color:var(--ink);font-size:max(0.9375rem,13PX);line-height:max(1.75rem,22.4PX);letter-spacing:-.01em}.pis>:last-child{text-align:right}
+.g4.k2>.pc.pc.t.t>div:not(:has(p)){padding-bottom:1.125rem}.nt .g4.k2>a[href*="guide"].pc.pc.t.t p,.nt .g4.k2>a[href*="living"].pc.pc.t.t p{display:none}.nt .g4.k2>a[href*="guide"].pc.pc.t.t>div,.nt .g4.k2>a[href*="living"].pc.pc.t.t>div{padding-bottom:1.125rem}}
