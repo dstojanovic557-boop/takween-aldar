@@ -727,3 +727,6 @@ footer .t .row{display:inline-grid!important;width:auto;justify-items:stretch;ga
 /* round 16 */
 @media(max-width:900PX){.pip .ho{text-align:right}.pip .ho b{color:var(--ink);font-size:max(0.9375rem,13PX);line-height:max(1.75rem,22.4PX);letter-spacing:-.01em}.pis>:last-child{text-align:right}
 .g4.k2>.pc.pc.t.t>div:not(:has(p)){padding-bottom:1.125rem}.nt .g4.k2>a[href*="guide"].pc.pc.t.t p,.nt .g4.k2>a[href*="living"].pc.pc.t.t p{display:none}.nt .g4.k2>a[href*="guide"].pc.pc.t.t>div,.nt .g4.k2>a[href*="living"].pc.pc.t.t>div{padding-bottom:1.125rem}}
+
+/* round 17: Safari ignores justify-self on block-level buttons, so give them their width directly */
+.apfirst{padding-top:7rem}@media(max-width:900PX){.apfirst{padding-top:3.5rem}.lo.btn.a.a.a,.sec>.btn.a.a.a{width:fit-content!important}}
