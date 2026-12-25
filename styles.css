@@ -732,13 +732,7 @@ footer .t .row{display:inline-grid!important;width:auto;justify-items:stretch;ga
 .apfirst{padding-top:7rem}@media(max-width:900PX){.apfirst{padding-top:3.5rem}.lo.btn.a.a.a,.sec>.btn.a.a.a{width:fit-content!important}}
 
 /* round 18: launch cards on desktop, both sides filled */
-@media(min-width:901PX){.lc .bd{gap:1.25rem}
-.lci small{display:block;color:var(--mut);font-size:max(0.9375rem,13PX);line-height:max(1.375rem,17.6PX)}.lci b{display:block;font-weight:500;white-space:nowrap}
-.lci .pip{display:flex;align-items:flex-end;justify-content:space-between;gap:1rem}.lci .pip b{font-size:2rem;line-height:2.5rem;letter-spacing:-.03em;color:var(--g)}
-.lci .pip .ho{text-align:right}.lci .pip .ho b{color:var(--ink);font-size:max(1.25rem,14PX);line-height:2.5rem;letter-spacing:-.01em}
-.lci .pis{display:flex;justify-content:space-between;gap:1rem;margin-top:1.25rem;padding-top:1.25rem;border-top:1PX solid var(--line)}.lci .pis b{font-size:max(1.125rem,14PX);line-height:max(1.75rem,22.4PX)}.lci .pis>:last-child{text-align:right}}
-@media(min-width:901PX){.list.three .prow{align-content:stretch;grid-template-rows:auto 1fr}.list.three .prow .inf{display:flex;flex-direction:column;justify-content:flex-start}.list.three .prow .inf .bt{margin-top:auto;padding-top:1.25rem}}
-
+@media(min-width:901PX){.lc .bd{gap:1.25rem}}
 /* round 19: list/map switch on the map page, calmer project rows */
 .pmh{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-top:0.5rem}.pmh .seg{flex:none;padding:0.375rem}.pmh .seg a{height:2.75rem;padding:0 1.25rem}.pmh .seg i{top:0.375rem;height:2.75rem}
 .pmi b{line-height:max(1.75rem,22.4PX)}.pmi small{margin-top:0.25rem;line-height:max(1.375rem,17.6PX)}
@@ -751,6 +745,11 @@ footer .t .row{display:inline-grid!important;width:auto;justify-items:stretch;ga
 /* round 20: grid cards keep price and specs, the developer sits on the right */
 .dlg{display:none}
 @media(min-width:901PX){.three .prow .pr{position:relative}.three .prow .dlg{display:block;position:absolute;right:0;bottom:0}
-.three .dlg .dv{display:flex;align-items:center;justify-content:center;gap:0.5rem;min-width:7rem;max-width:11rem;height:3.75rem;padding:0 1.125rem;border-radius:1.125rem;background:#fff;color:var(--ink);font-size:max(1rem,13PX);line-height:max(1.25rem,16PX);font-weight:500;text-align:center}
-.three .dlg .dv img{display:block;width:auto;height:auto;max-width:6.25rem;max-height:1.75rem;object-fit:contain}.three .dlg .dv:not(:has(img:only-child)) img{max-width:2.25rem}}
-@media(min-width:901PX){.three .prow .inf .pr{margin-top:1.25rem}.three .prow .inf .fg{margin-top:1.25rem}}@media(min-width:901PX) and (max-width:1100PX){.three .dlg .dv{min-width:5.5rem;padding:0 0.75rem;font-size:max(0.9375rem,13PX)}.three .dlg .dv img{max-width:5rem}}
+.dlg .dv{display:flex;align-items:center;justify-content:center;gap:0.5rem;min-width:7rem;max-width:11rem;height:3.75rem;padding:0 1.125rem;border-radius:1.125rem;background:#fff;color:var(--ink);font-size:max(1rem,13PX);line-height:max(1.25rem,16PX);font-weight:500;text-align:center}
+.dlg .dv img{display:block;width:auto;height:auto;max-width:6.25rem;max-height:1.75rem;object-fit:contain}.dlg .dv:not(:has(img:only-child)) img{max-width:2.25rem}}
+@media(min-width:901PX){.three .prow .inf .pr{margin-top:1.25rem}.three .prow .inf .fg{margin-top:1.25rem}}@media(min-width:901PX) and (max-width:1100PX){.dlg .dv{min-width:5.5rem;padding:0 0.75rem;font-size:max(0.9375rem,13PX)}.dlg .dv img{max-width:5rem}}
+
+/* round 21: same price row with the developer on the home launch cards */
+@media(min-width:901PX){.lct{display:flex;align-items:flex-end;justify-content:space-between;gap:0.75rem}.lcp small{display:block;color:var(--mut);font-size:max(1rem,13PX);line-height:max(1.5rem,19.2PX)}.lcp b{display:block;font-weight:500;white-space:nowrap}.lct>span:first-child b{font-size:1.875rem;line-height:2.5rem;letter-spacing:-.03em;color:var(--g)}
+.lct .dlg{display:block;flex:none}.lcf{display:grid;grid-template-columns:1fr 1fr;gap:0.5rem;margin-top:1.25rem}.lcf>div{background:#fff;border-radius:1rem;padding:0.75rem 1rem;min-width:0}.lcf small{font-size:max(0.875rem,13PX);line-height:max(1.25rem,16PX)}.lcf b{font-size:max(1.0625rem,14PX);line-height:max(1.5rem,19.2PX)}.lcf>div:last-child:nth-child(odd){grid-column:span 2}}
+@media(min-width:1300PX){.fxp>div:first-child{position:relative}.fxp .dlg{display:block;position:absolute;right:0;bottom:1rem}.fxp>div:first-child:has(+.fxf) .dlg{top:50%;bottom:auto;translate:0 -50%}.fxp .dlg .dv{background:var(--l)}}
